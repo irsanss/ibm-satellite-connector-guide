@@ -1,0 +1,28 @@
+# Connector Configuration Files
+connector-config.json
+connector-config-*.json
+*.pem
+*.key
+
+# Credentials and Secrets
+.env
+.env.local
+secrets/
+
+# Logs
+*.log
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
